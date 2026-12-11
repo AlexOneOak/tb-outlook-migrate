@@ -1,0 +1,14 @@
+# Private Thunderbird data
+msgFilterRules.dat
+
+# Generated reports and backups
+*.csv
+*.xml
+RulePreview.txt
+
+# Email migration credentials
+migration.csv
+
+# Local configuration and credentials
+.env
+*.local.ps1
